@@ -1,5 +1,8 @@
 Learning to program can make you more productive.
  
+
+
+
 計算機是 Computer, 而程式就是 Program, 這裡的 Computer 其實就是泛指能夠進行數位運算 (Digital Computation) 的裝置, 包括常見的個人電腦, 手機與平版.
 
 由於現今的工程師團隊在執行產品開發及應用流程中, 所牽涉的許多設計製造與管理, 都需要電腦軟體與硬體的整合. 因此了解電腦軟硬體的功能, 並操控電腦解決問題, 已經成為工程師的必備技能.
