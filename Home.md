@@ -1,3 +1,6 @@
+Learning to program can make you more productive.
+
+
 
 自學能力(英文+知識) + 程式能力(邏輯+數學) + 想像力(勇於挑戰) = 創造力
 
